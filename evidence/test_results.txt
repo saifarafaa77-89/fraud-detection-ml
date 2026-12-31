@@ -1,0 +1,11 @@
+test_inference_reconciliation (__main__.FraudProjectTests.test_inference_reconciliation) ... ok
+test_invalid_data (__main__.FraudProjectTests.test_invalid_data) ... ok
+test_metric_counts (__main__.FraudProjectTests.test_metric_counts) ... ok
+test_no_leakage (__main__.FraudProjectTests.test_no_leakage) ... ok
+test_reproducibility (__main__.FraudProjectTests.test_reproducibility) ... ok
+test_sql_reconciliation (__main__.FraudProjectTests.test_sql_reconciliation) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.312s
+
+OK

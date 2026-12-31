@@ -1,0 +1,47 @@
+{
+  "dataset_rows": 120000,
+  "split_rows": {
+    "train": 71758,
+    "validation": 24329,
+    "test": 23913
+  },
+  "split_positive_rate": {
+    "train": 0.039939797653223336,
+    "validation": 0.039787907435570716,
+    "test": 0.05854556099192908
+  },
+  "validation_average_precision": {
+    "logistic_regression": 0.19993695474323553,
+    "gradient_boosting": 0.20878336725096955
+  },
+  "selected_model": "gradient_boosting",
+  "validation_selected_threshold": 0.09121654848421505,
+  "test_baseline_average_precision": 0.05854556099192908,
+  "test": {
+    "average_precision": 0.2521150582017368,
+    "roc_auc": 0.775936712756439,
+    "precision": 0.25608519269776875,
+    "recall": 0.3607142857142857,
+    "f1": 0.29952550415183865,
+    "tn": 21046,
+    "fp": 1467,
+    "fn": 895,
+    "tp": 505,
+    "review_rate": 0.08246560448291725,
+    "review_cost_proxy": 10417
+  },
+  "test_default_threshold": {
+    "average_precision": 0.2521150582017368,
+    "roc_auc": 0.775936712756439,
+    "precision": 0.7166666666666667,
+    "recall": 0.030714285714285715,
+    "f1": 0.0589041095890411,
+    "tn": 22496,
+    "fp": 17,
+    "fn": 1357,
+    "tp": 43,
+    "review_rate": 0.002509095471082675,
+    "review_cost_proxy": 13587
+  },
+  "test_never_review_cost_proxy": 14000
+}

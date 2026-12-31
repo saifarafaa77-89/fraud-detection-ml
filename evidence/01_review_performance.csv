@@ -1,0 +1,4 @@
+channel,transactions,fraud_labels,reviews,fraud_detected,recall_pct
+mobile,10884,577,812,203,35.18
+web,7566,548,740,210,38.32
+in_store,5463,275,420,92,33.45
